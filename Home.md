@@ -1,1 +1,1 @@
-Welcome to the accessibility wiki!
+A place to store all the information and resources I pick up around accessibility, especially relating to the public sector.
