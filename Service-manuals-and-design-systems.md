@@ -36,16 +36,16 @@ Standards, guidance, and principles for the design of digital services in the De
 Information on how the Department for Education (DfE) creates accessible and inclusive products and services
 
 * [HM Land Registry Design System](https://hmlr-design-system.herokuapp.com/)  
-Guidance on how to use styles, components and patterns for building services for the HM Land Registry
+Guidance on how to use styles, components and patterns for building services for HM Land Registry
 
 * [Digital Land design system](https://digital-land.github.io/design-system/)  
-Design system from the team at the Department for Levelling Up, Houseing and Communities
+Design system from the team at the Department for Levelling Up, Housing and Communities
 
 * [Intelligence Community Design System](https://design.sis.gov.uk/)  
 Guidance on designing and building apps and services for the UK Intelligence Community, such as MI6, MI5 and GCHQ
 
 * [The National Archives Design Sytem](https://nationalarchives.github.io/design-system/)  
-Guidance on how to make services that are consistent with The Nation Archives
+Guidance on how to make services that are consistent with The National Archives
 
 * [MOD.UK Design System](https://design-system.service.mod.gov.uk/)  
 Guidance on designing and building consistent Defence systems from the Ministry of Defence (MOD)
