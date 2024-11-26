@@ -1,0 +1,63 @@
+## Browser plugins for Chrome, Firefox and Edge
+
+Here are some free browser plugins that I use to test webpages.
+
+### Automated checking
+
+My recommendation here is to try more than one of these when testing a webpage, because they all use difference accessibility engines so may pick up things that others don't.
+
+Also, you shouldn't rely solely on these automated tools to test for accessibility issues. There are limitations to these tools and the results will often need checking to ensure they are correct.
+
+You should combine automated testing with manual testing to get the best results.
+
+- [WebAim WAVE extension](http://wave.webaim.org/extension/)
+- [ARC Toolkit](https://www.tpgi.com/arc-platform/arc-toolkit/)
+- [axe DevTools](https://www.deque.com/axe/browser-extensions/)
+- [Accessibility Insights](https://accessibilityinsights.io/)
+
+### Other useful plugins
+- [Silktide Accessibility Checker](https://silktide.com/toolbar/)
+- HeadingsMap
+  - [Chrome](https://chromewebstore.google.com/detail/headingsmap/flbjommegcjonpdmenkdiocclhjacmbi)
+  - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/headingsmap/)
+  - [Edge](https://microsoftedge.microsoft.com/addons/detail/headingsmap/bokekiiaddinealohkmhjcgfanndmcgo)
+- Toggle JavaScript
+  - [Chrome](https://chromewebstore.google.com/detail/toggle-javascript/cidlcjdalomndpeagkjpnefhljffbnlo)
+  - [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/javascript-toggler/)
+  - [Edge](https://microsoftedge.microsoft.com/addons/detail/javascript-toggle-on-and-/ihjhpikpfleehggnjhhlogahjdnpkpdb)
+
+***
+
+## Assistive technologies (AT) and accessibility settings
+
+This is a list of assistive technologies that I use when testing for accessibility.
+
+There is more information in GOV.UK's service manual on [testing with assistive technologies](https://www.gov.uk/service-manual/technology/testing-with-assistive-technologies) which lists the different combinations of assistive technologies and browsers that government services must work with to meet their [Service Standard](https://www.gov.uk/service-manual/service-standard).
+
+- [JAWS](https://www.freedomscientific.com/Products/software/JAWS/) (Windows screen reader)
+- [NVDA](https://www.nvaccess.org/) (Windows screen reader)
+- [VoiceOver for iOS](https://support.apple.com/en-gb/guide/iphone/iph3e2e415f/ios) (Apple mobile screen reader)
+- [VoiceOver for Mac](https://support.apple.com/en-gb/guide/voiceover/welcome/mac) (Apple desktop screen reader
+- [TalkBack - part of Android](https://support.google.com/accessibility/android/answer/6283677) (Mobile screen reader)
+- [Dragon](https://www.nuance.com/en-gb/dragon.html) (Speech recognition software)
+- [ZoomText](https://www.freedomscientific.com/products/software/zoomtext/) (Screen magnification software)
+
+There are also other accessibility settings that can be activated as part of the operating system of your device that can be used for testing, such as:
+- [Windows Magnifier](https://support.microsoft.com/en-gb/windows/use-magnifier-to-make-things-on-the-screen-easier-to-see-414948ba-8b1c-d3bd-8615-0e5e32204198)
+- [Windows Narrator](https://support.microsoft.com/en-gb/windows/complete-guide-to-narrator-e4397a0d-ef4f-b386-d8ae-c172f109bdb1)
+- [Apple Zoom on iOS](https://support.apple.com/en-gb/guide/iphone/iph3e2e367e/ios)
+- [Apple Zoom on iPadOS](https://support.apple.com/en-gb/guide/ipad/ipad9a245e3e/ipados)
+- [Apple Zoom on Mac](https://support.apple.com/en-gb/guide/mac-help/mh40579/mac)
+- [Apple Voice Control on mobile devices](https://support.apple.com/en-gb/111778)
+- [Apple Voice Control on Mac](https://support.apple.com/en-gb/102225)
+
+***
+
+## Online tools
+- [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
+
+***
+
+## Automation
+- [Axe-core](https://github.com/dequelabs/axe-core)
+- [Pa11y](http://pa11y.org/)
