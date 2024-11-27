@@ -1,9 +1,28 @@
 There is plenty of information on how to write accessible and inclusive content in the [service manuals and design systems](./Service-manuals,-design-systems-and-accessibility-manuals).
 
-Here is a list of links offering guidance on specific types of content.
+Here is a list of links offering guidance on specific topics regarding content.
+
+## Content and screen readers
+Advice on creating content that works well with screen readers
+
+* [Don't Override Screen Reader Pronunciation](https://adrianroselli.com/2023/04/dont-override-screen-reader-pronunciation.html)  
+Article by Adrian Roselli on why you should not force screen readers to announce content as they (are told to) expect
+
+* [How to create content that works well with screen readers](https://accessibility.blog.gov.uk/2017/02/08/advice-for-creating-content-that-works-well-with-screen-readers/)  
+Accessibility in government blog article by Léonie Watson on writing content for screen readers
+
+***
+
+## Alt text
+Advice on how to write good alternative text for images
+
+* [Alternative text in action](https://accessibility.blog.gov.uk/2024/07/17/alternative-text-in-action/)  
+Accessibility in government blog article on writing and using alternative text
+
+***
 
 ## Data visualisation, charts and dashboards
-General advice on how to make data visualisation accessible, as well as using specific programs such as [Tableau](https://www.tableau.com) and [Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi).
+Advice on how to make data visualisation accessible, as well as using specific programs such as [Tableau](https://www.tableau.com) and [Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi).
 
 * [ONS guidance on data visualisation](https://service-manual.ons.gov.uk/data-visualisation)  
 Guidance for creating charts and tables and best practice for using colour by the Office for National Statistics (ONS)
