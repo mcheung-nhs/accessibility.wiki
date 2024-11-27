@@ -4,7 +4,7 @@ Here are some free browser plugins that I use to test webpages.
 
 ### Automated checking
 
-My recommendation here is to try more than one of these when testing a webpage, because they all use difference accessibility engines so may pick up things that others don't.
+My recommendation here is to try more than one of these when testing a webpage, because they all use different accessibility engines so may pick up things that others don't.
 
 Also, you shouldn't rely solely on these automated tools to test for accessibility issues. There are limitations to these tools and the results will often need checking to ensure they are correct.
 
