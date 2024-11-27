@@ -15,6 +15,8 @@ You should combine automated testing with manual testing to get the best results
 - [axe DevTools](https://www.deque.com/axe/browser-extensions/)
 - [Accessibility Insights](https://accessibilityinsights.io/)
 
+(A note on using [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) -  If you are using Chrome, then you have access to Lighthouse which is an automated tool to help you improve the quality of web pages, which includes scoring a page for accessibility. It uses the [axe-core](https://github.com/dequelabs/axe-core) accessibility engine but only runs a subset of the [accessibility rules](https://github.com/dequelabs/axe-core/blob/develop/doc/rule-descriptions.md), whereas axe DevTools runs all the rules, so you might as well just use that extension)
+
 ### Other useful plugins
 - [Silktide Accessibility Checker](https://silktide.com/toolbar/)
 - [WCAG Color Contrast Checker](https://accessibleweb.com/color-contrast-checker/)
