@@ -27,6 +27,9 @@ Advice on how to make data visualisation accessible, as well as using specific p
 * [ONS guidance on data visualisation](https://service-manual.ons.gov.uk/data-visualisation)  
 Guidance for creating charts and tables and best practice for using colour by the Office for National Statistics (ONS)
 
+* [Text descriptions for data visualisations](https://accessibility.blog.gov.uk/2023/04/13/text-descriptions-for-data-visualisations/)  
+Accessibility in government blog article on alternative text for data visualisations
+
 * [ONS guidance on dashboards](https://service-manual.ons.gov.uk/data-visualisation/guidance/dashboards)  
 Guidance by the Office for National Statistics (ONS) on how to use dashboards
 
