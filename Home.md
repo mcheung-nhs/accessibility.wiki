@@ -1,4 +1,4 @@
-A place to store all the information and resources I pick up around accessibility, especially relating to the public sector.
+A place to store all the information and resources I pick up around accessibility.
 
 - [Accessibility tools](./Accessibility-tools)
 - [Content guiudance](./Content-guidance)
