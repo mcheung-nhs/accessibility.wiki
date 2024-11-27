@@ -17,6 +17,7 @@ You should combine automated testing with manual testing to get the best results
 
 ### Other useful plugins
 - [Silktide Accessibility Checker](https://silktide.com/toolbar/)
+- [WCAG Color Contrast Checker](https://accessibleweb.com/color-contrast-checker/)
 - HeadingsMap
   - [Chrome](https://chromewebstore.google.com/detail/headingsmap/flbjommegcjonpdmenkdiocclhjacmbi)
   - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/headingsmap/)
