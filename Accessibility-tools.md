@@ -22,13 +22,13 @@ You should combine automated testing with manual testing to get the best results
 - [Silktide Accessibility Checker](https://silktide.com/toolbar/)
 - [WCAG Color Contrast Checker](https://accessibleweb.com/color-contrast-checker/)
 - HeadingsMap
-  - [Chrome](https://chromewebstore.google.com/detail/headingsmap/flbjommegcjonpdmenkdiocclhjacmbi)
-  - [Firefox](https://addons.mozilla.org/en-US/firefox/addon/headingsmap/)
-  - [Edge](https://microsoftedge.microsoft.com/addons/detail/headingsmap/bokekiiaddinealohkmhjcgfanndmcgo)
+  - [HeadingsMap for Chrome](https://chromewebstore.google.com/detail/headingsmap/flbjommegcjonpdmenkdiocclhjacmbi)
+  - [HeadingsMap for Firefox](https://addons.mozilla.org/en-US/firefox/addon/headingsmap/)
+  - [HeadingsMap for Edge](https://microsoftedge.microsoft.com/addons/detail/headingsmap/bokekiiaddinealohkmhjcgfanndmcgo)
 - Toggle JavaScript
-  - [Chrome](https://chromewebstore.google.com/detail/toggle-javascript/cidlcjdalomndpeagkjpnefhljffbnlo)
-  - [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/javascript-toggler/)
-  - [Edge](https://microsoftedge.microsoft.com/addons/detail/javascript-toggle-on-and-/ihjhpikpfleehggnjhhlogahjdnpkpdb)
+  - [Toggle JavaScript for Chrome](https://chromewebstore.google.com/detail/toggle-javascript/cidlcjdalomndpeagkjpnefhljffbnlo)
+  - [JavaScript Toggle On and Off for Firefox](https://addons.mozilla.org/en-GB/firefox/addon/javascript-toggler/)
+  - [JavaScript Toggle On and Off for Edge](https://microsoftedge.microsoft.com/addons/detail/javascript-toggle-on-and-/ihjhpikpfleehggnjhhlogahjdnpkpdb)
 
 ---
 
@@ -40,13 +40,17 @@ Here are some bookmarklets that I use when testing for accessibility.
 Submits the URL to the W3 validator to check for HTML errors
 
 - [WCAG parsing only](https://www.tpgi.com/wcag-2-0-parsing-error-bookmarklet/)  
-Used in conjunction with the 'Validate this page' above, this bookmarklet then parses the results from the validator to roughly show any [WCAG 2.1 4.1.1](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html) parsing errors. Although this criterion has been removed in WCAG 2.2, it can be useful to show any errors that might affect accessibility.
+Used in conjunction with the 'Validate this page' above, this bookmarklet then parses the results from the validator to roughly show any [WCAG 2.1 4.1.1 Parsing](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html) errors. Although this criterion has been removed in WCAG 2.2, it can be useful to show any errors that might affect accessibility.
 
 - [Text spacing](https://codepen.io/stevef/full/YLMqbo)  
 Quick test of [WCAG 1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) by increasing line height, paragraph spacing, letter spacing and word spacing
 
 - [Target size](https://cdpn.io/pen/debug/YzdwWZw)  
 Checks [WCAG 2.5.8 Target Size (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) by showing any overlapping controls
+
+The [Department for Education accessibility and inclusive design manual bookmarklets](https://accessibility.education.gov.uk/knowledge-hub/tools-testing/bookmarklets) section is worth looking at.
+
+There is also a list of [bookmarklets by Adrian Roselli](https://adrianroselli.com/2015/01/css-bookmarklets-for-testing-and-fixing.html) that you may steal.
 
 ---
 
