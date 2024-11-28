@@ -18,6 +18,7 @@ You should combine automated testing with manual testing to get the best results
 (A note on using [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) -  If you are using Chrome, then you have access to Lighthouse which is an automated tool to help you improve the quality of web pages, which includes scoring a page for accessibility. It uses the [axe-core](https://github.com/dequelabs/axe-core) accessibility engine but only runs a subset of the [accessibility rules](https://github.com/dequelabs/axe-core/blob/develop/doc/rule-descriptions.md), whereas axe DevTools runs all the rules, so you might as well just use that extension)
 
 ### Other useful plugins
+
 - [Silktide Accessibility Checker](https://silktide.com/toolbar/)
 - [WCAG Color Contrast Checker](https://accessibleweb.com/color-contrast-checker/)
 - HeadingsMap
@@ -29,7 +30,25 @@ You should combine automated testing with manual testing to get the best results
   - [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/javascript-toggler/)
   - [Edge](https://microsoftedge.microsoft.com/addons/detail/javascript-toggle-on-and-/ihjhpikpfleehggnjhhlogahjdnpkpdb)
 
-***
+---
+
+## Bookmarklets
+
+Here are some bookmarklets that I use when testing for accessibility.
+
+- [Validate this page](https://validator.w3.org/favelets.html)  
+Submits the URL to the W3 validator to check for HTML errors
+
+- [WCAG parsing only](https://www.tpgi.com/wcag-2-0-parsing-error-bookmarklet/)  
+Used in conjunction with the 'Validate this page' above, this bookmarklet then parses the results from the validator to roughly show any [WCAG 2.1 4.1.1](https://www.w3.org/WAI/WCAG21/Understanding/parsing.html) parsing errors. Although this criterion has been removed in WCAG 2.2, it can be useful to show any errors that might affect accessibility.
+
+- [Text spacing](https://codepen.io/stevef/full/YLMqbo)  
+Quick test of [WCAG 1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) by increasing line height, paragraph spacing, letter spacing and word spacing
+
+- [Target size](https://cdpn.io/pen/debug/YzdwWZw)  
+Checks [WCAG 2.5.8 Target Size (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) by showing any overlapping controls
+
+---
 
 ## Assistive technologies (AT) and accessibility settings
 
@@ -54,13 +73,15 @@ There are also other accessibility settings that can be activated as part of the
 - [Apple Voice Control on mobile devices](https://support.apple.com/en-gb/111778)
 - [Apple Voice Control on Mac](https://support.apple.com/en-gb/102225)
 
-***
+---
 
 ## Online tools
+
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
 
-***
+---
 
 ## Automation
+
 - [Axe-core](https://github.com/dequelabs/axe-core)
 - [Pa11y](http://pa11y.org/)
