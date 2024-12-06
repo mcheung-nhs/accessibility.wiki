@@ -50,6 +50,8 @@ Checks [WCAG 2.5.8 Target Size (Minimum)](https://www.w3.org/WAI/WCAG22/Understa
 
 The [Department for Education accessibility and inclusive design manual bookmarklets](https://accessibility.education.gov.uk/knowledge-hub/tools-testing/bookmarklets) section is worth looking at.
 
+The [Department for Environment, Food and Rural Affairs (Defra) accessibility resources](https://defra-design.github.io/accessibility/resources/content/accessibility-testing-bookmarklets/) website have a good list of bookmarklets and tools. This is useful for those on managed laptops where you may not have permission to install additional tools.
+
 There is also a list of [bookmarklets by Adrian Roselli](https://adrianroselli.com/2015/01/css-bookmarklets-for-testing-and-fixing.html) that you may steal.
 
 ---
