@@ -23,6 +23,30 @@ Accessibility in government blog article on writing and using alternative text
 
 ---
 
+## Documents
+
+Advice on publishing documents
+
+- [PDFs and other non-HTML documents](https://service-manual.nhs.uk/content/pdfs-and-other-non-html-documents)  
+NHS Digital service manual content guidance on avoiding non-html documents
+
+- [Publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents)  
+GOV.UK's guidance on publishing accessible documents
+
+- [Making a positive change: PDF to HTML](https://accessibility.blog.gov.uk/2023/06/12/making-a-positive-change-pdf-to-html/)  
+Accessibility in government blog article about PDF versus HTML
+
+- [Accessibility is a choice](https://digital.nhs.uk/blog/transformation-blog/2024/accessibility-is-a-choice)  
+NHS England's Claire Dellar discusses how inaccessible documents and content can affect her
+
+- [Cleaning our way to accessibility](https://accessibility.blog.gov.uk/2020/02/28/cleaning-our-way-to-accessibility/)  
+Accessibility in government blog article about how Leeds City Council tidied up their website content
+
+- [Why GOV.UK content should be published in HTML and not PDF](https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/)  
+An old, but still relevant, Government Digital Service blog article on publishing in HTML rather than PDF
+
+---
+
 ## Data visualisation and dashboards
 
 Advice on how to make data visualisation accessible, as well as using specific programs such as [Tableau](https://www.tableau.com) and [Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi).
