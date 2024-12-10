@@ -33,6 +33,9 @@ NHS Digital service manual content guidance on avoiding non-html documents
 - [Publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents)  
 GOV.UK's guidance on publishing accessible documents
 
+- [Accessible PDF design](https://service-manual.ons.gov.uk/brand-guidelines/application/accessible-pdf-design)  
+The Office for National Statistics (ONS) has guidance on using Adobe InDesign and Acrobat to optimise documents for accessibility when creating PDFs.
+
 - [Making a positive change: PDF to HTML](https://accessibility.blog.gov.uk/2023/06/12/making-a-positive-change-pdf-to-html/)  
 Accessibility in government blog article about PDF versus HTML
 
