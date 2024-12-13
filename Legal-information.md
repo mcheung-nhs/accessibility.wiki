@@ -22,6 +22,12 @@ The report and information on remaining issues and progress will be passed to th
 
 GDS will periodically publish information about what they have found from monitoring and list websites with non-compliant accessibility statements.
 
+- [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)  
+- [Accessibility monitoring: how we test](https://www.gov.uk/guidance/accessibility-monitoring-how-we-test)
+- [Accessibility monitoring of public sector websites and mobile apps 2020-2021](https://www.gov.uk/government/publications/accessibility-monitoring-of-public-sector-websites-and-mobile-apps-2020-2021/accessibility-monitoring-of-public-sector-websites-and-mobile-apps-2020-2021)
+- [How organisations respond to accessibility monitoring](https://accessibility.blog.gov.uk/2023/08/23/how-organisations-respond-to-accessibility-monitoring/)
+
+
 ### Accessibility statements
 
 As part of the accessibility regulations, public sector bodies websites must include an accessibility statement.
@@ -30,10 +36,3 @@ As part of the accessibility regulations, public sector bodies websites must inc
 - [Model accessibility statement](https://www.gov.uk/guidance/model-accessibility-statement)
 - [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
 - [NHS.UK accessibility statement](https://www.nhs.uk/accessibility-statement/)
-
-## Further information
-
-- [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)  
-- [Accessibility monitoring: how we test](https://www.gov.uk/guidance/accessibility-monitoring-how-we-test)
-- [Accessibility monitoring of public sector websites and mobile apps 2020-2021](https://www.gov.uk/government/publications/accessibility-monitoring-of-public-sector-websites-and-mobile-apps-2020-2021/accessibility-monitoring-of-public-sector-websites-and-mobile-apps-2020-2021)
-- [How organisations respond to accessibility monitoring](https://accessibility.blog.gov.uk/2023/08/23/how-organisations-respond-to-accessibility-monitoring/)

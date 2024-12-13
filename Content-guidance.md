@@ -14,12 +14,21 @@ Accessibility in government blog article by Léonie Watson on writing content fo
 
 ---
 
-## Alt text
+## Images and alt text
 
-Advice on how to write good alternative text for images
+Advice on the use of images and how to write good alternative text
+
+- [Images - GOV.UK design system](https://design-system.service.gov.uk/styles/images/)  
+GOV.UK design system guidance on the use of images
+
+- [Images, charts, and alt text](https://accessibility.education.gov.uk/knowledge-hub/common-issues/alt-text)  
+Common issues found by the Department for Education (DoE) regarding images, charts, and alt text
 
 - [Alternative text in action](https://accessibility.blog.gov.uk/2024/07/17/alternative-text-in-action/)  
 Accessibility in government blog article on writing and using alternative text
+
+- [What’s the alternative? How to write good alt text](https://design102.blog.gov.uk/2022/01/14/whats-the-alternative-how-to-write-good-alt-text/)  
+Design102 blog article by the Government Communication Service (GCS) on how to write good alt text
 
 ---
 
@@ -91,3 +100,26 @@ Article by Iteration Insights on creating a usable and accessible dashboard in P
 
 - [Making Power BI Reports More Accessible to Screen Readers: Enhancing Data Accessibility for All Users](https://altisconsulting.com/au/insights/making-power-bi-reports-more-accessible-to-screen-readers-enhancing-data-accessibility-for-all-users/)  
 Article by Altis on making Power BI reports more accessible
+
+---
+
+## Video
+
+- [Subtitles and captions: What’s the difference?](https://design102.blog.gov.uk/2024/11/01/subtitles-and-captions-whats-the-difference/)  
+Design102 blog article from th Government Communication Service (GCS) about subtitles and captions
+
+---
+
+## British Sign Language
+
+- [British Sign Language (BSL) icon guidance](https://github.com/nhsuk/nhsuk-service-manual-community-backlog/issues/547)  
+The NHS.UK Multimedia team have been working on creating a digital BSL icon for use within the NHS, healthcare settings and cross-government organisations
+
+- [Government Communication Service tips to deliver better British Sign Language content](https://accessibility.blog.gov.uk/2024/01/29/government-communication-service-tips-to-deliver-better-british-sign-language-content/)  
+Accessibility in government blog article by the Government Communication Service (GCS) about the guidance it has published on how to plan for and produce British Sign Language (BSL) content
+
+- [How Department for Work and Pensions improved its content for Deaf people who use British Sign Language](https://gcs.civilservice.gov.uk/blog/how-department-for-work-and-pensions-improved-its-content-for-deaf-people-who-use-british-sign-language/)  
+Blog article from the Department for Work and Pensions (DWP) on the challenges and changes they faces while working on and improving their BSL content
+
+- [The British Sign Language (BSL) report 2022](https://www.gov.uk/government/publications/the-british-sign-language-bsl-report-2022/the-british-sign-language-bsl-report-2022)  
+A report published in July 2023 capturing data on BSL usage in government communications for England, Scotland and Wales

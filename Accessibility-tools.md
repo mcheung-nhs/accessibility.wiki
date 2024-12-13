@@ -56,7 +56,7 @@ There is also a list of [bookmarklets by Adrian Roselli](https://adrianroselli.c
 
 ---
 
-## Assistive technologies (AT) and accessibility settings
+## Assistive technology (AT) and accessibility settings
 
 This is a list of assistive technologies that I use when testing for accessibility.
 
