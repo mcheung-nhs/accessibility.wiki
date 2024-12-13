@@ -103,14 +103,20 @@ Article by Altis on making Power BI reports more accessible
 
 ---
 
-## Video
+## Audio and video
+
+- [Audio and video](https://design.homeoffice.gov.uk/accessibility/audio-and-video)  
+Audio and video accessibility guidance from the Home Office
 
 - [Subtitles and captions: What’s the difference?](https://design102.blog.gov.uk/2024/11/01/subtitles-and-captions-whats-the-difference/)  
 Design102 blog article from th Government Communication Service (GCS) about subtitles and captions
 
 ---
 
-## British Sign Language
+## British Sign Language (BSL)
+
+- [British Sign Language (BSL) quality assurance standard](https://service-manual.nhs.uk/content/british-sign-language-BSL-quality-assurance-standard)  
+Clinical assurance process for creating BSL translations of pre-recorded videos for the NHS
 
 - [British Sign Language (BSL) icon guidance](https://github.com/nhsuk/nhsuk-service-manual-community-backlog/issues/547)  
 The NHS.UK Multimedia team have been working on creating a digital BSL icon for use within the NHS, healthcare settings and cross-government organisations
