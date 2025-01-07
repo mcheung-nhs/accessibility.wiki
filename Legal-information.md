@@ -24,6 +24,7 @@ GDS will periodically publish information about what they have found from monito
 
 - [Public sector website and mobile application accessibility monitoring](https://www.gov.uk/guidance/public-sector-website-and-mobile-application-accessibility-monitoring)  
 - [Accessibility monitoring: how we test](https://www.gov.uk/guidance/accessibility-monitoring-how-we-test)
+- [What GDS has found from public sector accessibility monitoring](https://accessibility.blog.gov.uk/2024/12/17/what-gds-has-found-from-public-sector-accessibility-monitoring/)
 - [Accessibility monitoring of public sector websites and mobile apps 2020-2021](https://www.gov.uk/government/publications/accessibility-monitoring-of-public-sector-websites-and-mobile-apps-2020-2021/accessibility-monitoring-of-public-sector-websites-and-mobile-apps-2020-2021)
 - [How organisations respond to accessibility monitoring](https://accessibility.blog.gov.uk/2023/08/23/how-organisations-respond-to-accessibility-monitoring/)
 
