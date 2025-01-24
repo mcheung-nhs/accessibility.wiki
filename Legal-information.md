@@ -37,6 +37,8 @@ As part of the accessibility regulations, public sector bodies websites must inc
 - [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
 - [NHS.UK accessibility statement](https://www.nhs.uk/accessibility-statement/)
 
+--
+
 ## Procurement
 
 The [Public Contracts Regulations 2015](https://www.legislation.gov.uk/uksi/2015/102/contents) contains provisions that relate to accessibility when public bodies procure goods and services.
