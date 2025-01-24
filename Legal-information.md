@@ -28,7 +28,6 @@ GDS will periodically publish information about what they have found from monito
 - [Accessibility monitoring of public sector websites and mobile apps 2020-2021](https://www.gov.uk/government/publications/accessibility-monitoring-of-public-sector-websites-and-mobile-apps-2020-2021/accessibility-monitoring-of-public-sector-websites-and-mobile-apps-2020-2021)
 - [How organisations respond to accessibility monitoring](https://accessibility.blog.gov.uk/2023/08/23/how-organisations-respond-to-accessibility-monitoring/)
 
-
 ### Accessibility statements
 
 As part of the accessibility regulations, public sector bodies websites must include an accessibility statement.
@@ -37,3 +36,10 @@ As part of the accessibility regulations, public sector bodies websites must inc
 - [Model accessibility statement](https://www.gov.uk/guidance/model-accessibility-statement)
 - [Sample accessibility statement](https://www.gov.uk/government/publications/sample-accessibility-statement)
 - [NHS.UK accessibility statement](https://www.nhs.uk/accessibility-statement/)
+
+## Procurement
+
+The [Public Contracts Regulations 2015](https://www.legislation.gov.uk/uksi/2015/102/contents) contains provisions that relate to accessibility when public bodies procure goods and services.
+
+- [Regulation 42](https://www.legislation.gov.uk/uksi/2015/102/regulation/42) requires public authorities to ensure that their technical specifications for products and services must take into account accessibility criteria for persons with disabilities, except in duly justified cases. 
+- [Regulation 67](https://www.legislation.gov.uk/uksi/2015/102/regulation/67) mentions the criteria for assessing the quality of proposals submitted during the tendering process. It emphasises that public contracts should consider quality aspects, including accessibility and design suitable for all users.
