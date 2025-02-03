@@ -1,4 +1,4 @@
-There is plenty of information on how to write accessible and inclusive content in the various government [service manuals and design systems](./Service-manuals,-design-systems-and-accessibility-manuals).
+There is plenty of information on how to write accessible and inclusive content in the various government [service manuals and design systems](./Service-manuals,-design-systems-and-accessibility-guidance).
 
 Here is a list of links offering guidance on specific topics regarding content.
 
