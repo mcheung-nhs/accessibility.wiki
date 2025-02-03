@@ -91,3 +91,20 @@ There are also other accessibility settings that can be activated as part of the
 
 - [Axe-core](https://github.com/dequelabs/axe-core)
 - [Pa11y](http://pa11y.org/)
+
+---
+
+## Overlays / widgets
+
+You may come across accessibility overlays or widgets that aim to improve the accessibility of your website. Some claim to make your site compliant with accessibility regulations. They work by applying extra code, usually JavaScript and CSS, to attempt to make improvements to the front-end code.
+
+It has not been proven that any overlay can cause a website to be completely compliant with the regulations.
+
+Therefore, the general advice is not to use them.
+
+Some have been known to make a website worse from an accessibility point of view and many accessibility experts will not recommend their usage.
+
+- [Accessibility guidance for development - NHS digital service manual](https://service-manual.nhs.uk/accessibility/development)
+- [Overlay Fact Sheet](https://overlayfactsheet.com/en/)
+- [Accessibility overlays don’t guarantee compliance with European legislation](https://www.edf-feph.org/accessibility-overlays-dont-guarantee-compliance-with-european-legislation/)
+- [FTC orders AI accessibility startup accessiBe to pay $1M for misleading advertising](https://techcrunch.com/2025/01/03/ftc-orders-ai-accessibility-startup-accessibe-to-pay-1m-for-misleading-advertising/)
