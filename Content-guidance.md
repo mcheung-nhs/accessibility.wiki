@@ -92,6 +92,9 @@ Accessibility statement information specifically mentioning issues with Tableau 
 - [Accessibility in Power BI](https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-overview)  
 Information from Microsoft on accessibility in Power BI and designing accessible reports
 
+- [Accessible Power BI reporting](https://www.norfolk.gov.uk/article/69316/Introduction-to-accessible-Power-BI-reporting)  
+Guidance by Norfolk County Council on accessible Power BI reporting
+
 - [Power BI Accessibility Guidance](https://usability.yale.edu/web-accessibility/articles/power-bi-accessibility-guidance)  
 Guidance for Assistive Technology Users and Report Authors by Yale University
 
