@@ -104,6 +104,11 @@ Article by Iteration Insights on creating a usable and accessible dashboard in P
 - [Making Power BI Reports More Accessible to Screen Readers: Enhancing Data Accessibility for All Users](https://altisconsulting.com/au/insights/making-power-bi-reports-more-accessible-to-screen-readers-enhancing-data-accessibility-for-all-users/)  
 Article by Altis on making Power BI reports more accessible
 
+### Microsoft Power Apps
+
+- [Microsoft Power Apps Accessibility](https://defra-design.github.io/accessibility/resources/content/microsoft-power-apps-accessibility/)
+Information from Defra about the accessibility issues they identified in Power Apps
+
 ---
 
 ## Audio and video
