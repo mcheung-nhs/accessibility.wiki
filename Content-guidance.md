@@ -106,7 +106,7 @@ Article by Altis on making Power BI reports more accessible
 
 ### Microsoft Power Apps
 
-- [Microsoft Power Apps Accessibility](https://defra-design.github.io/accessibility/resources/content/microsoft-power-apps-accessibility/)
+- [Microsoft Power Apps accessibility](https://defra-design.github.io/accessibility/resources/content/microsoft-power-apps-accessibility/)  
 Information from Defra about the accessibility issues they identified in Power Apps
 
 ---

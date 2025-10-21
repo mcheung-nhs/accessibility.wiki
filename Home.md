@@ -19,6 +19,7 @@ A place to store all the information and resources I use about accessibility.
     - [Dashboards](./Content-guidance#dashboards)
     - [Tableau](./Content-guidance#tableau)
     - [Power BI](./Content-guidance#power-bi)
+    - [Microsoft Power Apps](./Content-guidance#microsoft-power-apps)
   - [Audio and video](./Content-guidance#audio-and-video)
   - [British Sign Language (BSL)](./Content-guidance#british-sign-language-bsl)
 - [Legal information](./Legal-information)
