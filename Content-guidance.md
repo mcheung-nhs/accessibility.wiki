@@ -45,6 +45,9 @@ GOV.UK's guidance on publishing accessible documents
 - [Accessible PDF design](https://service-manual.ons.gov.uk/brand-guidelines/application/accessible-pdf-design)  
 The Office for National Statistics (ONS) has guidance on using Adobe InDesign and Acrobat to optimise documents for accessibility when creating PDFs.
 
+- [How to make PDFs accessibility](https://www.norfolk.gov.uk/article/44504/How-to-get-started)
+Guidance by Norfolk Country Council on how to make PDFs accessible
+
 - [Making a positive change: PDF to HTML](https://accessibility.blog.gov.uk/2023/06/12/making-a-positive-change-pdf-to-html/)  
 Accessibility in government blog article about PDF versus HTML
 
