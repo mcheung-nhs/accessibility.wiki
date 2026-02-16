@@ -83,7 +83,10 @@ There are also other accessibility settings that can be activated as part of the
 
 ## Online tools
 
-- [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
+- [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)  
+Enter foreground and background colours to check contrast ratios
+- [Estimate how many people using your website might be disabled](https://how-many.herokuapp.com/)  
+Tool that estimates the number of people with disabilities who use a website
 
 ---
 
