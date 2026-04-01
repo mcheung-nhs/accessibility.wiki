@@ -19,8 +19,8 @@ GOV.UK's guidance on how to do a basic accessibility check on your website if yo
 - [NHS accessibility checklist](https://nhsdigital.github.io/accessibility-checklist/)  
 An accessibility check by the NHS based on the Web Content Accessibility Guidelines (WCAG) 2.2.
 
-- [WCAG 2.1 Primer](https://alphagov.github.io/wcag-primer/)  
-The primer is intended for use by the UK cross government accessibility community
+- [A guide to WCAG](https://alphagov.github.io/guide-to-wcag/)
+A guide by volunteers across the UK public sector to help you make websites, documents and apps accessible to everyone
 
 - [Home Office Accessibility standard](https://design.homeoffice.gov.uk/accessibility/standard)  
-The Standard closely aligns with and simplifies the Web Content Accessibility Guidelines (WCAG) 2.1
+The Standard closely aligns with and simplifies the Web Content Accessibility Guidelines (WCAG) 2.2
