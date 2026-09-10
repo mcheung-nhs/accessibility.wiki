@@ -79,8 +79,8 @@ Accessibility in government blog article on alternative text for data visualisat
 - [ONS guidance on dashboards](https://service-manual.ons.gov.uk/data-visualisation/guidance/dashboards)  
 Guidance by the Office for National Statistics (ONS) on how to use dashboards
 
-- [Government Analysis Function on dashboards](https://analysisfunction.civilservice.gov.uk/policy-store/top-tips-for-designing-dashboards/)  
-Guidance by the Analysis Function Central Team based at the Office for National Statistics (ONS) on how to publish dashboards
+- [Government Analysis Function on testing dashboards for design and accessibility](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-testing-dashboards-for-design-and-accessibility/)  
+Guidance by the Analysis Function Central Team based at the Office for National Statistics (ONS) on testing dashboards
 
 ### Tableau
 
