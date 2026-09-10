@@ -11,7 +11,7 @@ Also, you shouldn't rely solely on these automated tools to test for accessibili
 You should combine automated testing with manual testing to get the best results.
 
 - [WebAim WAVE extension](http://wave.webaim.org/extension/)
-- [ARC Toolkit](https://www.tpgi.com/arc-platform/arc-toolkit/)
+- [ARC Toolkit](https://vispero.com/lp/arc-toolkit/)
 - [axe DevTools](https://www.deque.com/axe/browser-extensions/)
 - [Accessibility Insights](https://accessibilityinsights.io/)
 
